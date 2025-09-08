@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: #001242;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5;
+    color: #EAEBED;
+}
+header{
+    background-color: #000022;
+    color: #EAEBED;
+    padding: 20px;
+    text-align: center;
+}
+header h1{
+  font-size: 2.5em;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-decoration: none;
+    font-size: 1.5em;
+}
+.menu a{
+    color: white;
+        text-decoration: none;
+        font-weight: bold;
+}
+
+.presentacion, .secciones{
+    width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #0094C6;
+}
+.secciones article{
+    margin-bottom: 20px;
+}
+.secciones h3{
+    color: #005E7C;
+    font-size: 20px;
+}
+footer{
+    background-color: #000022;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+#tabla-temporadas{
+    margin: 20px auto;
+    border: 2px solid #000022;
+}
+#tabla-temporadas *{
+    border: 2px solid #000022;
+    padding: 10px;
+}
+#tabla-temporadas img{
+    width: 200px;
+    height: auto;
+    border: none;
+}
+#tabla-temporadas thead{
+    background-color: #005E7C;
+}
+
+.personajes-galeria{
+    display: flex;           
+    flex-wrap: wrap;       
+    gap: 20px;               
+    justify-content: center;
+}
+
+.presentacion-personaje {
+    max-width: 200px;       
+    text-align: center;      
+}
+
+.presentacion-personaje img {
+    width: 100%;            
+    height: auto;          
+    display: block;          
+}

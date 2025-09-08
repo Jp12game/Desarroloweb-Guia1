@@ -1,0 +1,24 @@
+body{
+    background-color: lightblue;
+}
+body div{
+    font-size: 20px;
+}
+body div h2{
+    text-decoration: underline;
+    color: white;
+}
+#parrafo-uno{
+    color: navy;
+    font-weight: bold;
+}
+#parrafo-dos{
+    text-transform: uppercase;
+    text-align: justify;
+}
+#parrafo-tres{
+    font-size: 12px;
+}
+#parrafo-tres span{
+    font-style: italic;
+}
